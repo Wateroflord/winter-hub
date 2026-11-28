@@ -122,26 +122,26 @@
   },
   "Wateroflord/kbju-tracker|KBJU-Tracker-Setup.exe": {
    "a": {
-    "KBJU-Tracker-Setup.exe": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-51/KBJU-Tracker-Setup.exe",
-    "KBJU-Tracker-Windows.zip": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-51/KBJU-Tracker-Windows.zip",
-    "KBJU-Tracker-arm64-v8a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-51/KBJU-Tracker-arm64-v8a.apk",
-    "KBJU-Tracker-armeabi-v7a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-51/KBJU-Tracker-armeabi-v7a.apk",
-    "KBJU-Tracker-x86_64.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-51/KBJU-Tracker-x86_64.apk",
-    "KBJU-Tracker.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-51/KBJU-Tracker.apk"
+    "KBJU-Tracker-Setup.exe": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-53/KBJU-Tracker-Setup.exe",
+    "KBJU-Tracker-Windows.zip": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-53/KBJU-Tracker-Windows.zip",
+    "KBJU-Tracker-arm64-v8a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-53/KBJU-Tracker-arm64-v8a.apk",
+    "KBJU-Tracker-armeabi-v7a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-53/KBJU-Tracker-armeabi-v7a.apk",
+    "KBJU-Tracker-x86_64.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-53/KBJU-Tracker-x86_64.apk",
+    "KBJU-Tracker.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-53/KBJU-Tracker.apk"
    },
-   "b": 51,
+   "b": 53,
    "d": "2026-11-28",
    "h": {
-    "KBJU-Tracker-Setup.exe": "234cecfb4ed597fbe28b905e5d4697ef416e8dfb6037b3ff75a9fce4499e6c7c",
-    "KBJU-Tracker-Windows.zip": "88e4f79f944c63ab41d1297533f6db7722ef3e53db580a9fe6090d5336f2beb1",
-    "KBJU-Tracker-arm64-v8a.apk": "d5276943cee8ebd3c39155fde48a729f483a05e440c2353f53841f674b35496b",
-    "KBJU-Tracker-armeabi-v7a.apk": "42398b38f79bc2dceb12cc1eb153965c885c2af3ae128d5cd377462ee45c4f94",
-    "KBJU-Tracker-x86_64.apk": "15d171afe44ae3dfee7c2bb99c16ea6bd325fe592b1ff288813d2fadd36a3c34",
-    "KBJU-Tracker.apk": "d5276943cee8ebd3c39155fde48a729f483a05e440c2353f53841f674b35496b"
+    "KBJU-Tracker-Setup.exe": "a7b547683d66baab283edf07e66af29292843f1cb5550be2ae436546eacc3c26",
+    "KBJU-Tracker-Windows.zip": "bbbf45d6b18c27f6fffc69f9ed2df3a712f2f404d955fdecd121755f4375081f",
+    "KBJU-Tracker-arm64-v8a.apk": "99df1e43cf0e1b8a363f228e722cef08746af26db4398a7a702422c6e4ec5e73",
+    "KBJU-Tracker-armeabi-v7a.apk": "6461e6e6e26d9d0c6bb4f7b62520bb84af7c17334ab1446604a39cd57f70b6ca",
+    "KBJU-Tracker-x86_64.apk": "a119d2368108031146c646c339aeb66c14f9418dbbe8cae6839c77b6e1d2297f",
+    "KBJU-Tracker.apk": "99df1e43cf0e1b8a363f228e722cef08746af26db4398a7a702422c6e4ec5e73"
    },
    "s": {
-    "KBJU-Tracker-Setup.exe": 89078029,
-    "KBJU-Tracker-Windows.zip": 97602998,
+    "KBJU-Tracker-Setup.exe": 89078481,
+    "KBJU-Tracker-Windows.zip": 97602894,
     "KBJU-Tracker-arm64-v8a.apk": 35069462,
     "KBJU-Tracker-armeabi-v7a.apk": 33725915,
     "KBJU-Tracker-x86_64.apk": 35995131,
@@ -150,26 +150,26 @@
   },
   "Wateroflord/kbju-tracker|KBJU-Tracker.apk": {
    "a": {
-    "KBJU-Tracker-Setup.exe": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-51/KBJU-Tracker-Setup.exe",
-    "KBJU-Tracker-Windows.zip": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-51/KBJU-Tracker-Windows.zip",
-    "KBJU-Tracker-arm64-v8a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-51/KBJU-Tracker-arm64-v8a.apk",
-    "KBJU-Tracker-armeabi-v7a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-51/KBJU-Tracker-armeabi-v7a.apk",
-    "KBJU-Tracker-x86_64.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-51/KBJU-Tracker-x86_64.apk",
-    "KBJU-Tracker.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-51/KBJU-Tracker.apk"
+    "KBJU-Tracker-Setup.exe": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-53/KBJU-Tracker-Setup.exe",
+    "KBJU-Tracker-Windows.zip": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-53/KBJU-Tracker-Windows.zip",
+    "KBJU-Tracker-arm64-v8a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-53/KBJU-Tracker-arm64-v8a.apk",
+    "KBJU-Tracker-armeabi-v7a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-53/KBJU-Tracker-armeabi-v7a.apk",
+    "KBJU-Tracker-x86_64.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-53/KBJU-Tracker-x86_64.apk",
+    "KBJU-Tracker.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-53/KBJU-Tracker.apk"
    },
-   "b": 51,
+   "b": 53,
    "d": "2026-11-28",
    "h": {
-    "KBJU-Tracker-Setup.exe": "234cecfb4ed597fbe28b905e5d4697ef416e8dfb6037b3ff75a9fce4499e6c7c",
-    "KBJU-Tracker-Windows.zip": "88e4f79f944c63ab41d1297533f6db7722ef3e53db580a9fe6090d5336f2beb1",
-    "KBJU-Tracker-arm64-v8a.apk": "d5276943cee8ebd3c39155fde48a729f483a05e440c2353f53841f674b35496b",
-    "KBJU-Tracker-armeabi-v7a.apk": "42398b38f79bc2dceb12cc1eb153965c885c2af3ae128d5cd377462ee45c4f94",
-    "KBJU-Tracker-x86_64.apk": "15d171afe44ae3dfee7c2bb99c16ea6bd325fe592b1ff288813d2fadd36a3c34",
-    "KBJU-Tracker.apk": "d5276943cee8ebd3c39155fde48a729f483a05e440c2353f53841f674b35496b"
+    "KBJU-Tracker-Setup.exe": "a7b547683d66baab283edf07e66af29292843f1cb5550be2ae436546eacc3c26",
+    "KBJU-Tracker-Windows.zip": "bbbf45d6b18c27f6fffc69f9ed2df3a712f2f404d955fdecd121755f4375081f",
+    "KBJU-Tracker-arm64-v8a.apk": "99df1e43cf0e1b8a363f228e722cef08746af26db4398a7a702422c6e4ec5e73",
+    "KBJU-Tracker-armeabi-v7a.apk": "6461e6e6e26d9d0c6bb4f7b62520bb84af7c17334ab1446604a39cd57f70b6ca",
+    "KBJU-Tracker-x86_64.apk": "a119d2368108031146c646c339aeb66c14f9418dbbe8cae6839c77b6e1d2297f",
+    "KBJU-Tracker.apk": "99df1e43cf0e1b8a363f228e722cef08746af26db4398a7a702422c6e4ec5e73"
    },
    "s": {
-    "KBJU-Tracker-Setup.exe": 89078029,
-    "KBJU-Tracker-Windows.zip": 97602998,
+    "KBJU-Tracker-Setup.exe": 89078481,
+    "KBJU-Tracker-Windows.zip": 97602894,
     "KBJU-Tracker-arm64-v8a.apk": 35069462,
     "KBJU-Tracker-armeabi-v7a.apk": 33725915,
     "KBJU-Tracker-x86_64.apk": 35995131,
@@ -687,5 +687,5 @@
    }
   }
  },
- "updated": "2026-11-28T22:51:38Z"
+ "updated": "2026-11-28T23:16:31Z"
 }
