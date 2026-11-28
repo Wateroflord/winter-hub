@@ -381,71 +381,71 @@
   },
   "Wateroflord/winter-hub|Winter-Hub-Setup.exe": {
    "a": {
-    "Winter-Hub-Setup.exe": "https://github.com/Wateroflord/winter-hub/releases/download/build-21/Winter-Hub-Setup.exe",
-    "Winter-Hub-Windows.zip": "https://github.com/Wateroflord/winter-hub/releases/download/build-21/Winter-Hub-Windows.zip",
-    "Winter-Hub-arm64-v8a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-21/Winter-Hub-arm64-v8a.apk",
-    "Winter-Hub-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-21/Winter-Hub-armeabi-v7a.apk",
-    "Winter-Hub-x86_64.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-21/Winter-Hub-x86_64.apk",
-    "Winter-Hub.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-21/Winter-Hub.apk"
+    "Winter-Hub-Setup.exe": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-Setup.exe",
+    "Winter-Hub-Windows.zip": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-Windows.zip",
+    "Winter-Hub-arm64-v8a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-arm64-v8a.apk",
+    "Winter-Hub-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-armeabi-v7a.apk",
+    "Winter-Hub-x86_64.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-x86_64.apk",
+    "Winter-Hub.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub.apk"
    },
-   "b": 21,
-   "d": "2026-11-26",
+   "b": 22,
+   "d": "2026-11-28",
    "h": {
-    "Winter-Hub-Setup.exe": "6bff9c0e49f7ab176c4fee55a7927d02a6efb3d5fff20edb551eeb779b9c6509",
-    "Winter-Hub-Windows.zip": "4ba302dd8e082cc8814acc43e23e88cde11547174ac97a989fbfdd8cf0f44165",
-    "Winter-Hub-arm64-v8a.apk": "ae6763fb77372cebc2dc54c0a9a1c0ad5bd6fe79a8dd57517dee12df8bd5c4b6",
-    "Winter-Hub-armeabi-v7a.apk": "fe4df731d6e38a3b47399ed270c2f47fdc059f0927138dde9d383b5275b7be00",
-    "Winter-Hub-x86_64.apk": "7e000d43dca2fd657f89946f81c9d7ea6bb1b7072f233128b0b5dd10134bba47",
-    "Winter-Hub.apk": "ae6763fb77372cebc2dc54c0a9a1c0ad5bd6fe79a8dd57517dee12df8bd5c4b6"
+    "Winter-Hub-Setup.exe": "e4840d57976ae1c66a1cbc4ece281336759b8ae0d6bf31814f30478e1a3d42d5",
+    "Winter-Hub-Windows.zip": "591135c0a0702ca2befa52fa848eef90a2db19d306eec611c11d9501fe799094",
+    "Winter-Hub-arm64-v8a.apk": "a4fa01f25d25e79ebe725144c10a7ff9e5a69394422f66e6bbb286c56fe55cb5",
+    "Winter-Hub-armeabi-v7a.apk": "9b4dcc9b60e35d23f3cb83b653bb9d7cad5adc76ac4cf0aee00b9a400d6c9454",
+    "Winter-Hub-x86_64.apk": "f5c84df09f5e0642433892c920651d580a86f74242250b1aae883ac4aa6f1086",
+    "Winter-Hub.apk": "a4fa01f25d25e79ebe725144c10a7ff9e5a69394422f66e6bbb286c56fe55cb5"
    },
    "s": {
-    "Winter-Hub-Setup.exe": 10325787,
-    "Winter-Hub-Windows.zip": 11797278,
-    "Winter-Hub-arm64-v8a.apk": 17325277,
-    "Winter-Hub-armeabi-v7a.apk": 14630115,
+    "Winter-Hub-Setup.exe": 10328777,
+    "Winter-Hub-Windows.zip": 11800843,
+    "Winter-Hub-arm64-v8a.apk": 17329373,
+    "Winter-Hub-armeabi-v7a.apk": 14634211,
     "Winter-Hub-x86_64.apk": 18820308,
-    "Winter-Hub.apk": 17325277
+    "Winter-Hub.apk": 17329373
    }
   },
   "Wateroflord/winter-hub|Winter-Hub.apk": {
    "a": {
-    "Winter-Hub-Setup.exe": "https://github.com/Wateroflord/winter-hub/releases/download/build-21/Winter-Hub-Setup.exe",
-    "Winter-Hub-Windows.zip": "https://github.com/Wateroflord/winter-hub/releases/download/build-21/Winter-Hub-Windows.zip",
-    "Winter-Hub-arm64-v8a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-21/Winter-Hub-arm64-v8a.apk",
-    "Winter-Hub-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-21/Winter-Hub-armeabi-v7a.apk",
-    "Winter-Hub-x86_64.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-21/Winter-Hub-x86_64.apk",
-    "Winter-Hub.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-21/Winter-Hub.apk"
+    "Winter-Hub-Setup.exe": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-Setup.exe",
+    "Winter-Hub-Windows.zip": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-Windows.zip",
+    "Winter-Hub-arm64-v8a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-arm64-v8a.apk",
+    "Winter-Hub-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-armeabi-v7a.apk",
+    "Winter-Hub-x86_64.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-x86_64.apk",
+    "Winter-Hub.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub.apk"
    },
-   "b": 21,
-   "d": "2026-11-26",
+   "b": 22,
+   "d": "2026-11-28",
    "h": {
-    "Winter-Hub-Setup.exe": "6bff9c0e49f7ab176c4fee55a7927d02a6efb3d5fff20edb551eeb779b9c6509",
-    "Winter-Hub-Windows.zip": "4ba302dd8e082cc8814acc43e23e88cde11547174ac97a989fbfdd8cf0f44165",
-    "Winter-Hub-arm64-v8a.apk": "ae6763fb77372cebc2dc54c0a9a1c0ad5bd6fe79a8dd57517dee12df8bd5c4b6",
-    "Winter-Hub-armeabi-v7a.apk": "fe4df731d6e38a3b47399ed270c2f47fdc059f0927138dde9d383b5275b7be00",
-    "Winter-Hub-x86_64.apk": "7e000d43dca2fd657f89946f81c9d7ea6bb1b7072f233128b0b5dd10134bba47",
-    "Winter-Hub.apk": "ae6763fb77372cebc2dc54c0a9a1c0ad5bd6fe79a8dd57517dee12df8bd5c4b6"
+    "Winter-Hub-Setup.exe": "e4840d57976ae1c66a1cbc4ece281336759b8ae0d6bf31814f30478e1a3d42d5",
+    "Winter-Hub-Windows.zip": "591135c0a0702ca2befa52fa848eef90a2db19d306eec611c11d9501fe799094",
+    "Winter-Hub-arm64-v8a.apk": "a4fa01f25d25e79ebe725144c10a7ff9e5a69394422f66e6bbb286c56fe55cb5",
+    "Winter-Hub-armeabi-v7a.apk": "9b4dcc9b60e35d23f3cb83b653bb9d7cad5adc76ac4cf0aee00b9a400d6c9454",
+    "Winter-Hub-x86_64.apk": "f5c84df09f5e0642433892c920651d580a86f74242250b1aae883ac4aa6f1086",
+    "Winter-Hub.apk": "a4fa01f25d25e79ebe725144c10a7ff9e5a69394422f66e6bbb286c56fe55cb5"
    },
    "s": {
-    "Winter-Hub-Setup.exe": 10325787,
-    "Winter-Hub-Windows.zip": 11797278,
-    "Winter-Hub-arm64-v8a.apk": 17325277,
-    "Winter-Hub-armeabi-v7a.apk": 14630115,
+    "Winter-Hub-Setup.exe": 10328777,
+    "Winter-Hub-Windows.zip": 11800843,
+    "Winter-Hub-arm64-v8a.apk": 17329373,
+    "Winter-Hub-armeabi-v7a.apk": 14634211,
     "Winter-Hub-x86_64.apk": 18820308,
-    "Winter-Hub.apk": 17325277
+    "Winter-Hub.apk": 17329373
    }
   },
   "Wateroflord/winter-jarvis|Jarvis-Setup.exe": {
    "a": {
-    "Jarvis-Setup.exe": "https://github.com/Wateroflord/winter-jarvis/releases/download/build-14/Jarvis-Setup.exe"
+    "Jarvis-Setup.exe": "https://github.com/Wateroflord/winter-jarvis/releases/download/build-17/Jarvis-Setup.exe"
    },
-   "b": 14,
+   "b": 17,
    "d": "2026-11-28",
    "h": {
-    "Jarvis-Setup.exe": "863d00a67785d56b1a81f846deaae17fa689e7c6929aabe4a52cabdcd36e8801"
+    "Jarvis-Setup.exe": "90241d30081fe73203efa4e60bdce20d1b7f42a71dd139a50664b0e8a22f94b6"
    },
    "s": {
-    "Jarvis-Setup.exe": 125604364
+    "Jarvis-Setup.exe": 125754041
    }
   },
   "Wateroflord/winter-language|Winter-Language-Setup.exe": {
@@ -687,5 +687,5 @@
    }
   }
  },
- "updated": "2026-11-28T13:20:30Z"
+ "updated": "2026-11-28T15:54:09Z"
 }
