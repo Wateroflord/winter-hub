@@ -437,15 +437,15 @@
   },
   "Wateroflord/winter-jarvis|Jarvis-Setup.exe": {
    "a": {
-    "Jarvis-Setup.exe": "https://github.com/Wateroflord/winter-jarvis/releases/download/build-25/Jarvis-Setup.exe"
+    "Jarvis-Setup.exe": "https://github.com/Wateroflord/winter-jarvis/releases/download/build-26/Jarvis-Setup.exe"
    },
-   "b": 25,
+   "b": 26,
    "d": "2026-11-28",
    "h": {
-    "Jarvis-Setup.exe": "ff891a8c7ddfb995bf41da5e5385745e35968ee97236278c65d72efaaa23d597"
+    "Jarvis-Setup.exe": "f0487f68e052d2b25db49baf915ecdae67e3f20b4f1b355045d9172810d13627"
    },
    "s": {
-    "Jarvis-Setup.exe": 125794932
+    "Jarvis-Setup.exe": 125797048
    }
   },
   "Wateroflord/winter-language|Winter-Language-Setup.exe": {
@@ -687,5 +687,5 @@
    }
   }
  },
- "updated": "2026-11-28T18:31:22Z"
+ "updated": "2026-11-28T18:44:01Z"
 }
