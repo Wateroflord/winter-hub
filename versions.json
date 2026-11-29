@@ -122,58 +122,58 @@
   },
   "Wateroflord/kbju-tracker|KBJU-Tracker-Setup.exe": {
    "a": {
-    "KBJU-Tracker-Setup.exe": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-56/KBJU-Tracker-Setup.exe",
-    "KBJU-Tracker-Windows.zip": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-56/KBJU-Tracker-Windows.zip",
-    "KBJU-Tracker-arm64-v8a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-56/KBJU-Tracker-arm64-v8a.apk",
-    "KBJU-Tracker-armeabi-v7a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-56/KBJU-Tracker-armeabi-v7a.apk",
-    "KBJU-Tracker-x86_64.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-56/KBJU-Tracker-x86_64.apk",
-    "KBJU-Tracker.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-56/KBJU-Tracker.apk"
+    "KBJU-Tracker-Setup.exe": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-58/KBJU-Tracker-Setup.exe",
+    "KBJU-Tracker-Windows.zip": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-58/KBJU-Tracker-Windows.zip",
+    "KBJU-Tracker-arm64-v8a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-58/KBJU-Tracker-arm64-v8a.apk",
+    "KBJU-Tracker-armeabi-v7a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-58/KBJU-Tracker-armeabi-v7a.apk",
+    "KBJU-Tracker-x86_64.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-58/KBJU-Tracker-x86_64.apk",
+    "KBJU-Tracker.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-58/KBJU-Tracker.apk"
    },
-   "b": 56,
+   "b": 58,
    "d": "2026-11-29",
    "h": {
-    "KBJU-Tracker-Setup.exe": "bc9578e3bb27e72039039a4e65f0ef97ead24ba2c3d63de267bca496635830bb",
-    "KBJU-Tracker-Windows.zip": "aae0a8f6a4492c407175c1e5ddeda65743f200e36d456dfbfc65b15d0bd3d37d",
-    "KBJU-Tracker-arm64-v8a.apk": "9b244eeec4609d5378bbe7f7699a7d827e78d2f3da0a656720b696d67d597563",
-    "KBJU-Tracker-armeabi-v7a.apk": "56f3f881298044f22815df16eae79d11db5b5614fda351b69a8c119e7a9cb610",
-    "KBJU-Tracker-x86_64.apk": "43320e6de08c43b352adb6c73bfa21496b9783beeaa32ed56d5eabd3b63b56c0",
-    "KBJU-Tracker.apk": "9b244eeec4609d5378bbe7f7699a7d827e78d2f3da0a656720b696d67d597563"
+    "KBJU-Tracker-Setup.exe": "4bc6637eb71eecaf6f00787cf36232bd958aeb92a2bd90b46607fb7c4e5e75ef",
+    "KBJU-Tracker-Windows.zip": "2da0b8a044e81fa2ec7060ced8d899e47696db26671a7057ccb89b4c8f5be489",
+    "KBJU-Tracker-arm64-v8a.apk": "29f1eead91885278116b5787759ca6f1227ddb42b5ec90be7989dbf4d90c9388",
+    "KBJU-Tracker-armeabi-v7a.apk": "1e803e3aeaae08c59962ca6fc98c029e551330f3617265c3daad609ca7220ac9",
+    "KBJU-Tracker-x86_64.apk": "047faf9ed216b41521b85078b1152b0dbf3cf5e0fb4d64901c42b4b16ccdb3ca",
+    "KBJU-Tracker.apk": "29f1eead91885278116b5787759ca6f1227ddb42b5ec90be7989dbf4d90c9388"
    },
    "s": {
-    "KBJU-Tracker-Setup.exe": 89147362,
-    "KBJU-Tracker-Windows.zip": 97700134,
-    "KBJU-Tracker-arm64-v8a.apk": 35184150,
-    "KBJU-Tracker-armeabi-v7a.apk": 33848795,
-    "KBJU-Tracker-x86_64.apk": 36109819,
-    "KBJU-Tracker.apk": 35184150
+    "KBJU-Tracker-Setup.exe": 89228038,
+    "KBJU-Tracker-Windows.zip": 97813314,
+    "KBJU-Tracker-arm64-v8a.apk": 35294742,
+    "KBJU-Tracker-armeabi-v7a.apk": 33979867,
+    "KBJU-Tracker-x86_64.apk": 36220411,
+    "KBJU-Tracker.apk": 35294742
    }
   },
   "Wateroflord/kbju-tracker|KBJU-Tracker.apk": {
    "a": {
-    "KBJU-Tracker-Setup.exe": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-56/KBJU-Tracker-Setup.exe",
-    "KBJU-Tracker-Windows.zip": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-56/KBJU-Tracker-Windows.zip",
-    "KBJU-Tracker-arm64-v8a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-56/KBJU-Tracker-arm64-v8a.apk",
-    "KBJU-Tracker-armeabi-v7a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-56/KBJU-Tracker-armeabi-v7a.apk",
-    "KBJU-Tracker-x86_64.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-56/KBJU-Tracker-x86_64.apk",
-    "KBJU-Tracker.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-56/KBJU-Tracker.apk"
+    "KBJU-Tracker-Setup.exe": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-58/KBJU-Tracker-Setup.exe",
+    "KBJU-Tracker-Windows.zip": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-58/KBJU-Tracker-Windows.zip",
+    "KBJU-Tracker-arm64-v8a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-58/KBJU-Tracker-arm64-v8a.apk",
+    "KBJU-Tracker-armeabi-v7a.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-58/KBJU-Tracker-armeabi-v7a.apk",
+    "KBJU-Tracker-x86_64.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-58/KBJU-Tracker-x86_64.apk",
+    "KBJU-Tracker.apk": "https://github.com/Wateroflord/kbju-tracker/releases/download/build-58/KBJU-Tracker.apk"
    },
-   "b": 56,
+   "b": 58,
    "d": "2026-11-29",
    "h": {
-    "KBJU-Tracker-Setup.exe": "bc9578e3bb27e72039039a4e65f0ef97ead24ba2c3d63de267bca496635830bb",
-    "KBJU-Tracker-Windows.zip": "aae0a8f6a4492c407175c1e5ddeda65743f200e36d456dfbfc65b15d0bd3d37d",
-    "KBJU-Tracker-arm64-v8a.apk": "9b244eeec4609d5378bbe7f7699a7d827e78d2f3da0a656720b696d67d597563",
-    "KBJU-Tracker-armeabi-v7a.apk": "56f3f881298044f22815df16eae79d11db5b5614fda351b69a8c119e7a9cb610",
-    "KBJU-Tracker-x86_64.apk": "43320e6de08c43b352adb6c73bfa21496b9783beeaa32ed56d5eabd3b63b56c0",
-    "KBJU-Tracker.apk": "9b244eeec4609d5378bbe7f7699a7d827e78d2f3da0a656720b696d67d597563"
+    "KBJU-Tracker-Setup.exe": "4bc6637eb71eecaf6f00787cf36232bd958aeb92a2bd90b46607fb7c4e5e75ef",
+    "KBJU-Tracker-Windows.zip": "2da0b8a044e81fa2ec7060ced8d899e47696db26671a7057ccb89b4c8f5be489",
+    "KBJU-Tracker-arm64-v8a.apk": "29f1eead91885278116b5787759ca6f1227ddb42b5ec90be7989dbf4d90c9388",
+    "KBJU-Tracker-armeabi-v7a.apk": "1e803e3aeaae08c59962ca6fc98c029e551330f3617265c3daad609ca7220ac9",
+    "KBJU-Tracker-x86_64.apk": "047faf9ed216b41521b85078b1152b0dbf3cf5e0fb4d64901c42b4b16ccdb3ca",
+    "KBJU-Tracker.apk": "29f1eead91885278116b5787759ca6f1227ddb42b5ec90be7989dbf4d90c9388"
    },
    "s": {
-    "KBJU-Tracker-Setup.exe": 89147362,
-    "KBJU-Tracker-Windows.zip": 97700134,
-    "KBJU-Tracker-arm64-v8a.apk": 35184150,
-    "KBJU-Tracker-armeabi-v7a.apk": 33848795,
-    "KBJU-Tracker-x86_64.apk": 36109819,
-    "KBJU-Tracker.apk": 35184150
+    "KBJU-Tracker-Setup.exe": 89228038,
+    "KBJU-Tracker-Windows.zip": 97813314,
+    "KBJU-Tracker-arm64-v8a.apk": 35294742,
+    "KBJU-Tracker-armeabi-v7a.apk": 33979867,
+    "KBJU-Tracker-x86_64.apk": 36220411,
+    "KBJU-Tracker.apk": 35294742
    }
   },
   "Wateroflord/mog-battle|Mog-Battle-Setup.exe": {
@@ -216,120 +216,120 @@
   },
   "Wateroflord/winter-chat|Winter-Chat-Server-Setup.exe": {
    "a": {
-    "Winter-Chat-Linux.tar.gz": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Linux.tar.gz",
-    "Winter-Chat-Server-Linux.tar.gz": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Server-Linux.tar.gz",
-    "Winter-Chat-Server-Setup.exe": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Server-Setup.exe",
-    "Winter-Chat-Server-Windows.zip": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Server-Windows.zip",
-    "Winter-Chat-Setup.exe": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Setup.exe",
-    "Winter-Chat-Windows.zip": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Windows.zip",
-    "Winter-Chat-arm64-v8a.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-arm64-v8a.apk",
-    "Winter-Chat-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-armeabi-v7a.apk",
-    "Winter-Chat-x86_64.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-x86_64.apk",
-    "Winter-Chat.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat.apk"
+    "Winter-Chat-Linux.tar.gz": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Linux.tar.gz",
+    "Winter-Chat-Server-Linux.tar.gz": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Server-Linux.tar.gz",
+    "Winter-Chat-Server-Setup.exe": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Server-Setup.exe",
+    "Winter-Chat-Server-Windows.zip": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Server-Windows.zip",
+    "Winter-Chat-Setup.exe": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Setup.exe",
+    "Winter-Chat-Windows.zip": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Windows.zip",
+    "Winter-Chat-arm64-v8a.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-arm64-v8a.apk",
+    "Winter-Chat-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-armeabi-v7a.apk",
+    "Winter-Chat-x86_64.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-x86_64.apk",
+    "Winter-Chat.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat.apk"
    },
-   "b": 40,
-   "d": "2026-11-28",
+   "b": 44,
+   "d": "2026-11-29",
    "h": {
-    "Winter-Chat-Linux.tar.gz": "288fc15593758f87884d917a7afcfb20aba604687298cb687fd5056a69062086",
-    "Winter-Chat-Server-Linux.tar.gz": "11e4769b088646555fc24d03b4a5fe67469999cc4ef68e8bf923d743658272c7",
-    "Winter-Chat-Server-Setup.exe": "7e3e2cf20693ad55faea19eb34448402bb7938e2599565c367c9df86a01e028f",
-    "Winter-Chat-Server-Windows.zip": "cf272b8b169218957ddf0cbcfcfadb524d6a4a1a263c13735de6b2b97158c608",
-    "Winter-Chat-Setup.exe": "dfe1026de0d7172db8693c8853c98765d519fca850aa7b2cca263e6e81f2ab0d",
-    "Winter-Chat-Windows.zip": "852ad03c9dfe76daccf567a76531c589ff69440ab1d9491700b4f3fdd29635f1",
-    "Winter-Chat-arm64-v8a.apk": "ac14d2bb7a76d53cc81dc4dfebae8b960965d21023426861a81ffbeabf6c9584",
-    "Winter-Chat-armeabi-v7a.apk": "d31f1b2e3cd49ecb56f169fb61f70ded73ba8ef3e6e434b797851815766147b4",
-    "Winter-Chat-x86_64.apk": "9ecfac7f9b11873f99cf861f682133c3b72f6d017b9f3a8a1afa12f11e5eca0c",
-    "Winter-Chat.apk": "ac14d2bb7a76d53cc81dc4dfebae8b960965d21023426861a81ffbeabf6c9584"
+    "Winter-Chat-Linux.tar.gz": "33e40d235de6cc0d1dcc5d0d2ccfb53625ffdf27a1c3d11dae1cc64cda1cf744",
+    "Winter-Chat-Server-Linux.tar.gz": "aa239301c0ddb3c251f939db42309dc84595c6d1098e1130133b5bf97c660edc",
+    "Winter-Chat-Server-Setup.exe": "18807ae72ea075a48b04d67fb9194b294fbeb633bcb88704b5f2b0d1b35a7e4d",
+    "Winter-Chat-Server-Windows.zip": "a7cd2cce3688cdfe29a902b7de6b8296d9d152cbfa3e2e990616bbf951a612e6",
+    "Winter-Chat-Setup.exe": "ab7582422d6cc8fec76567da31940ad1df466a525b5a279d8bc1b8c55a8d8136",
+    "Winter-Chat-Windows.zip": "1da5b5fdbb19318b45c053d6c5266da5ec18c63eaf5ab9eea42d9219428c7ee6",
+    "Winter-Chat-arm64-v8a.apk": "d1bc0a3d468cc19c99074d4abe145862dc9c5c32edac3e9dd3e6ab6da8ac2087",
+    "Winter-Chat-armeabi-v7a.apk": "a34cbcd44a43e832d0b5a26df3b586112371635575e17352920afb3ea1360633",
+    "Winter-Chat-x86_64.apk": "26cba9dfaa39231d60a1e7582464189b31af8cf56aad59441a955667f716580e",
+    "Winter-Chat.apk": "d1bc0a3d468cc19c99074d4abe145862dc9c5c32edac3e9dd3e6ab6da8ac2087"
    },
    "s": {
-    "Winter-Chat-Linux.tar.gz": 22986493,
-    "Winter-Chat-Server-Linux.tar.gz": 29130561,
-    "Winter-Chat-Server-Setup.exe": 22974076,
-    "Winter-Chat-Server-Windows.zip": 29369744,
-    "Winter-Chat-Setup.exe": 33332453,
-    "Winter-Chat-Windows.zip": 45243177,
+    "Winter-Chat-Linux.tar.gz": 23001892,
+    "Winter-Chat-Server-Linux.tar.gz": 29154453,
+    "Winter-Chat-Server-Setup.exe": 22994013,
+    "Winter-Chat-Server-Windows.zip": 29392122,
+    "Winter-Chat-Setup.exe": 33343435,
+    "Winter-Chat-Windows.zip": 45263381,
     "Winter-Chat-arm64-v8a.apk": 50969752,
-    "Winter-Chat-armeabi-v7a.apk": 41839786,
+    "Winter-Chat-armeabi-v7a.apk": 41888938,
     "Winter-Chat-x86_64.apk": 60296317,
     "Winter-Chat.apk": 50969752
    }
   },
   "Wateroflord/winter-chat|Winter-Chat-Setup.exe": {
    "a": {
-    "Winter-Chat-Linux.tar.gz": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Linux.tar.gz",
-    "Winter-Chat-Server-Linux.tar.gz": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Server-Linux.tar.gz",
-    "Winter-Chat-Server-Setup.exe": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Server-Setup.exe",
-    "Winter-Chat-Server-Windows.zip": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Server-Windows.zip",
-    "Winter-Chat-Setup.exe": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Setup.exe",
-    "Winter-Chat-Windows.zip": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Windows.zip",
-    "Winter-Chat-arm64-v8a.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-arm64-v8a.apk",
-    "Winter-Chat-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-armeabi-v7a.apk",
-    "Winter-Chat-x86_64.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-x86_64.apk",
-    "Winter-Chat.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat.apk"
+    "Winter-Chat-Linux.tar.gz": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Linux.tar.gz",
+    "Winter-Chat-Server-Linux.tar.gz": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Server-Linux.tar.gz",
+    "Winter-Chat-Server-Setup.exe": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Server-Setup.exe",
+    "Winter-Chat-Server-Windows.zip": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Server-Windows.zip",
+    "Winter-Chat-Setup.exe": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Setup.exe",
+    "Winter-Chat-Windows.zip": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Windows.zip",
+    "Winter-Chat-arm64-v8a.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-arm64-v8a.apk",
+    "Winter-Chat-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-armeabi-v7a.apk",
+    "Winter-Chat-x86_64.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-x86_64.apk",
+    "Winter-Chat.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat.apk"
    },
-   "b": 40,
-   "d": "2026-11-28",
+   "b": 44,
+   "d": "2026-11-29",
    "h": {
-    "Winter-Chat-Linux.tar.gz": "288fc15593758f87884d917a7afcfb20aba604687298cb687fd5056a69062086",
-    "Winter-Chat-Server-Linux.tar.gz": "11e4769b088646555fc24d03b4a5fe67469999cc4ef68e8bf923d743658272c7",
-    "Winter-Chat-Server-Setup.exe": "7e3e2cf20693ad55faea19eb34448402bb7938e2599565c367c9df86a01e028f",
-    "Winter-Chat-Server-Windows.zip": "cf272b8b169218957ddf0cbcfcfadb524d6a4a1a263c13735de6b2b97158c608",
-    "Winter-Chat-Setup.exe": "dfe1026de0d7172db8693c8853c98765d519fca850aa7b2cca263e6e81f2ab0d",
-    "Winter-Chat-Windows.zip": "852ad03c9dfe76daccf567a76531c589ff69440ab1d9491700b4f3fdd29635f1",
-    "Winter-Chat-arm64-v8a.apk": "ac14d2bb7a76d53cc81dc4dfebae8b960965d21023426861a81ffbeabf6c9584",
-    "Winter-Chat-armeabi-v7a.apk": "d31f1b2e3cd49ecb56f169fb61f70ded73ba8ef3e6e434b797851815766147b4",
-    "Winter-Chat-x86_64.apk": "9ecfac7f9b11873f99cf861f682133c3b72f6d017b9f3a8a1afa12f11e5eca0c",
-    "Winter-Chat.apk": "ac14d2bb7a76d53cc81dc4dfebae8b960965d21023426861a81ffbeabf6c9584"
+    "Winter-Chat-Linux.tar.gz": "33e40d235de6cc0d1dcc5d0d2ccfb53625ffdf27a1c3d11dae1cc64cda1cf744",
+    "Winter-Chat-Server-Linux.tar.gz": "aa239301c0ddb3c251f939db42309dc84595c6d1098e1130133b5bf97c660edc",
+    "Winter-Chat-Server-Setup.exe": "18807ae72ea075a48b04d67fb9194b294fbeb633bcb88704b5f2b0d1b35a7e4d",
+    "Winter-Chat-Server-Windows.zip": "a7cd2cce3688cdfe29a902b7de6b8296d9d152cbfa3e2e990616bbf951a612e6",
+    "Winter-Chat-Setup.exe": "ab7582422d6cc8fec76567da31940ad1df466a525b5a279d8bc1b8c55a8d8136",
+    "Winter-Chat-Windows.zip": "1da5b5fdbb19318b45c053d6c5266da5ec18c63eaf5ab9eea42d9219428c7ee6",
+    "Winter-Chat-arm64-v8a.apk": "d1bc0a3d468cc19c99074d4abe145862dc9c5c32edac3e9dd3e6ab6da8ac2087",
+    "Winter-Chat-armeabi-v7a.apk": "a34cbcd44a43e832d0b5a26df3b586112371635575e17352920afb3ea1360633",
+    "Winter-Chat-x86_64.apk": "26cba9dfaa39231d60a1e7582464189b31af8cf56aad59441a955667f716580e",
+    "Winter-Chat.apk": "d1bc0a3d468cc19c99074d4abe145862dc9c5c32edac3e9dd3e6ab6da8ac2087"
    },
    "s": {
-    "Winter-Chat-Linux.tar.gz": 22986493,
-    "Winter-Chat-Server-Linux.tar.gz": 29130561,
-    "Winter-Chat-Server-Setup.exe": 22974076,
-    "Winter-Chat-Server-Windows.zip": 29369744,
-    "Winter-Chat-Setup.exe": 33332453,
-    "Winter-Chat-Windows.zip": 45243177,
+    "Winter-Chat-Linux.tar.gz": 23001892,
+    "Winter-Chat-Server-Linux.tar.gz": 29154453,
+    "Winter-Chat-Server-Setup.exe": 22994013,
+    "Winter-Chat-Server-Windows.zip": 29392122,
+    "Winter-Chat-Setup.exe": 33343435,
+    "Winter-Chat-Windows.zip": 45263381,
     "Winter-Chat-arm64-v8a.apk": 50969752,
-    "Winter-Chat-armeabi-v7a.apk": 41839786,
+    "Winter-Chat-armeabi-v7a.apk": 41888938,
     "Winter-Chat-x86_64.apk": 60296317,
     "Winter-Chat.apk": 50969752
    }
   },
   "Wateroflord/winter-chat|Winter-Chat.apk": {
    "a": {
-    "Winter-Chat-Linux.tar.gz": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Linux.tar.gz",
-    "Winter-Chat-Server-Linux.tar.gz": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Server-Linux.tar.gz",
-    "Winter-Chat-Server-Setup.exe": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Server-Setup.exe",
-    "Winter-Chat-Server-Windows.zip": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Server-Windows.zip",
-    "Winter-Chat-Setup.exe": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Setup.exe",
-    "Winter-Chat-Windows.zip": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-Windows.zip",
-    "Winter-Chat-arm64-v8a.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-arm64-v8a.apk",
-    "Winter-Chat-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-armeabi-v7a.apk",
-    "Winter-Chat-x86_64.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat-x86_64.apk",
-    "Winter-Chat.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-40/Winter-Chat.apk"
+    "Winter-Chat-Linux.tar.gz": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Linux.tar.gz",
+    "Winter-Chat-Server-Linux.tar.gz": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Server-Linux.tar.gz",
+    "Winter-Chat-Server-Setup.exe": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Server-Setup.exe",
+    "Winter-Chat-Server-Windows.zip": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Server-Windows.zip",
+    "Winter-Chat-Setup.exe": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Setup.exe",
+    "Winter-Chat-Windows.zip": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-Windows.zip",
+    "Winter-Chat-arm64-v8a.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-arm64-v8a.apk",
+    "Winter-Chat-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-armeabi-v7a.apk",
+    "Winter-Chat-x86_64.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat-x86_64.apk",
+    "Winter-Chat.apk": "https://github.com/Wateroflord/winter-chat/releases/download/build-44/Winter-Chat.apk"
    },
-   "b": 40,
-   "d": "2026-11-28",
+   "b": 44,
+   "d": "2026-11-29",
    "h": {
-    "Winter-Chat-Linux.tar.gz": "288fc15593758f87884d917a7afcfb20aba604687298cb687fd5056a69062086",
-    "Winter-Chat-Server-Linux.tar.gz": "11e4769b088646555fc24d03b4a5fe67469999cc4ef68e8bf923d743658272c7",
-    "Winter-Chat-Server-Setup.exe": "7e3e2cf20693ad55faea19eb34448402bb7938e2599565c367c9df86a01e028f",
-    "Winter-Chat-Server-Windows.zip": "cf272b8b169218957ddf0cbcfcfadb524d6a4a1a263c13735de6b2b97158c608",
-    "Winter-Chat-Setup.exe": "dfe1026de0d7172db8693c8853c98765d519fca850aa7b2cca263e6e81f2ab0d",
-    "Winter-Chat-Windows.zip": "852ad03c9dfe76daccf567a76531c589ff69440ab1d9491700b4f3fdd29635f1",
-    "Winter-Chat-arm64-v8a.apk": "ac14d2bb7a76d53cc81dc4dfebae8b960965d21023426861a81ffbeabf6c9584",
-    "Winter-Chat-armeabi-v7a.apk": "d31f1b2e3cd49ecb56f169fb61f70ded73ba8ef3e6e434b797851815766147b4",
-    "Winter-Chat-x86_64.apk": "9ecfac7f9b11873f99cf861f682133c3b72f6d017b9f3a8a1afa12f11e5eca0c",
-    "Winter-Chat.apk": "ac14d2bb7a76d53cc81dc4dfebae8b960965d21023426861a81ffbeabf6c9584"
+    "Winter-Chat-Linux.tar.gz": "33e40d235de6cc0d1dcc5d0d2ccfb53625ffdf27a1c3d11dae1cc64cda1cf744",
+    "Winter-Chat-Server-Linux.tar.gz": "aa239301c0ddb3c251f939db42309dc84595c6d1098e1130133b5bf97c660edc",
+    "Winter-Chat-Server-Setup.exe": "18807ae72ea075a48b04d67fb9194b294fbeb633bcb88704b5f2b0d1b35a7e4d",
+    "Winter-Chat-Server-Windows.zip": "a7cd2cce3688cdfe29a902b7de6b8296d9d152cbfa3e2e990616bbf951a612e6",
+    "Winter-Chat-Setup.exe": "ab7582422d6cc8fec76567da31940ad1df466a525b5a279d8bc1b8c55a8d8136",
+    "Winter-Chat-Windows.zip": "1da5b5fdbb19318b45c053d6c5266da5ec18c63eaf5ab9eea42d9219428c7ee6",
+    "Winter-Chat-arm64-v8a.apk": "d1bc0a3d468cc19c99074d4abe145862dc9c5c32edac3e9dd3e6ab6da8ac2087",
+    "Winter-Chat-armeabi-v7a.apk": "a34cbcd44a43e832d0b5a26df3b586112371635575e17352920afb3ea1360633",
+    "Winter-Chat-x86_64.apk": "26cba9dfaa39231d60a1e7582464189b31af8cf56aad59441a955667f716580e",
+    "Winter-Chat.apk": "d1bc0a3d468cc19c99074d4abe145862dc9c5c32edac3e9dd3e6ab6da8ac2087"
    },
    "s": {
-    "Winter-Chat-Linux.tar.gz": 22986493,
-    "Winter-Chat-Server-Linux.tar.gz": 29130561,
-    "Winter-Chat-Server-Setup.exe": 22974076,
-    "Winter-Chat-Server-Windows.zip": 29369744,
-    "Winter-Chat-Setup.exe": 33332453,
-    "Winter-Chat-Windows.zip": 45243177,
+    "Winter-Chat-Linux.tar.gz": 23001892,
+    "Winter-Chat-Server-Linux.tar.gz": 29154453,
+    "Winter-Chat-Server-Setup.exe": 22994013,
+    "Winter-Chat-Server-Windows.zip": 29392122,
+    "Winter-Chat-Setup.exe": 33343435,
+    "Winter-Chat-Windows.zip": 45263381,
     "Winter-Chat-arm64-v8a.apk": 50969752,
-    "Winter-Chat-armeabi-v7a.apk": 41839786,
+    "Winter-Chat-armeabi-v7a.apk": 41888938,
     "Winter-Chat-x86_64.apk": 60296317,
     "Winter-Chat.apk": 50969752
    }
@@ -381,71 +381,71 @@
   },
   "Wateroflord/winter-hub|Winter-Hub-Setup.exe": {
    "a": {
-    "Winter-Hub-Setup.exe": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-Setup.exe",
-    "Winter-Hub-Windows.zip": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-Windows.zip",
-    "Winter-Hub-arm64-v8a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-arm64-v8a.apk",
-    "Winter-Hub-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-armeabi-v7a.apk",
-    "Winter-Hub-x86_64.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-x86_64.apk",
-    "Winter-Hub.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub.apk"
+    "Winter-Hub-Setup.exe": "https://github.com/Wateroflord/winter-hub/releases/download/build-23/Winter-Hub-Setup.exe",
+    "Winter-Hub-Windows.zip": "https://github.com/Wateroflord/winter-hub/releases/download/build-23/Winter-Hub-Windows.zip",
+    "Winter-Hub-arm64-v8a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-23/Winter-Hub-arm64-v8a.apk",
+    "Winter-Hub-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-23/Winter-Hub-armeabi-v7a.apk",
+    "Winter-Hub-x86_64.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-23/Winter-Hub-x86_64.apk",
+    "Winter-Hub.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-23/Winter-Hub.apk"
    },
-   "b": 22,
-   "d": "2026-11-28",
+   "b": 23,
+   "d": "2026-11-29",
    "h": {
-    "Winter-Hub-Setup.exe": "e4840d57976ae1c66a1cbc4ece281336759b8ae0d6bf31814f30478e1a3d42d5",
-    "Winter-Hub-Windows.zip": "591135c0a0702ca2befa52fa848eef90a2db19d306eec611c11d9501fe799094",
-    "Winter-Hub-arm64-v8a.apk": "a4fa01f25d25e79ebe725144c10a7ff9e5a69394422f66e6bbb286c56fe55cb5",
-    "Winter-Hub-armeabi-v7a.apk": "9b4dcc9b60e35d23f3cb83b653bb9d7cad5adc76ac4cf0aee00b9a400d6c9454",
-    "Winter-Hub-x86_64.apk": "f5c84df09f5e0642433892c920651d580a86f74242250b1aae883ac4aa6f1086",
-    "Winter-Hub.apk": "a4fa01f25d25e79ebe725144c10a7ff9e5a69394422f66e6bbb286c56fe55cb5"
+    "Winter-Hub-Setup.exe": "281cfc22ed0eef9b1d0f38f6ea3aead2f5134015dd1e19ee304429ba661622ed",
+    "Winter-Hub-Windows.zip": "c8fe1bbf96de90a0634f3c0e065fb58d312a2574734a35f09801faab386b21f8",
+    "Winter-Hub-arm64-v8a.apk": "ab0edc51fef1332601fbdc7b7e9a5aee61b3af83a3d1bba797d469e5d627edfb",
+    "Winter-Hub-armeabi-v7a.apk": "8ac6376bd8b9ec28eb799ac009d7dfb860eb6ca15ce57597394bd2b5280309fc",
+    "Winter-Hub-x86_64.apk": "7f0821f1b5a300500b7db4f41d16422aa194b76375fa6b6d462f25ef53dd4a9f",
+    "Winter-Hub.apk": "ab0edc51fef1332601fbdc7b7e9a5aee61b3af83a3d1bba797d469e5d627edfb"
    },
    "s": {
-    "Winter-Hub-Setup.exe": 10328777,
-    "Winter-Hub-Windows.zip": 11800843,
-    "Winter-Hub-arm64-v8a.apk": 17329373,
-    "Winter-Hub-armeabi-v7a.apk": 14634211,
-    "Winter-Hub-x86_64.apk": 18820308,
-    "Winter-Hub.apk": 17329373
+    "Winter-Hub-Setup.exe": 10331485,
+    "Winter-Hub-Windows.zip": 11803207,
+    "Winter-Hub-arm64-v8a.apk": 17333469,
+    "Winter-Hub-armeabi-v7a.apk": 14638307,
+    "Winter-Hub-x86_64.apk": 18824404,
+    "Winter-Hub.apk": 17333469
    }
   },
   "Wateroflord/winter-hub|Winter-Hub.apk": {
    "a": {
-    "Winter-Hub-Setup.exe": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-Setup.exe",
-    "Winter-Hub-Windows.zip": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-Windows.zip",
-    "Winter-Hub-arm64-v8a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-arm64-v8a.apk",
-    "Winter-Hub-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-armeabi-v7a.apk",
-    "Winter-Hub-x86_64.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub-x86_64.apk",
-    "Winter-Hub.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-22/Winter-Hub.apk"
+    "Winter-Hub-Setup.exe": "https://github.com/Wateroflord/winter-hub/releases/download/build-23/Winter-Hub-Setup.exe",
+    "Winter-Hub-Windows.zip": "https://github.com/Wateroflord/winter-hub/releases/download/build-23/Winter-Hub-Windows.zip",
+    "Winter-Hub-arm64-v8a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-23/Winter-Hub-arm64-v8a.apk",
+    "Winter-Hub-armeabi-v7a.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-23/Winter-Hub-armeabi-v7a.apk",
+    "Winter-Hub-x86_64.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-23/Winter-Hub-x86_64.apk",
+    "Winter-Hub.apk": "https://github.com/Wateroflord/winter-hub/releases/download/build-23/Winter-Hub.apk"
    },
-   "b": 22,
-   "d": "2026-11-28",
+   "b": 23,
+   "d": "2026-11-29",
    "h": {
-    "Winter-Hub-Setup.exe": "e4840d57976ae1c66a1cbc4ece281336759b8ae0d6bf31814f30478e1a3d42d5",
-    "Winter-Hub-Windows.zip": "591135c0a0702ca2befa52fa848eef90a2db19d306eec611c11d9501fe799094",
-    "Winter-Hub-arm64-v8a.apk": "a4fa01f25d25e79ebe725144c10a7ff9e5a69394422f66e6bbb286c56fe55cb5",
-    "Winter-Hub-armeabi-v7a.apk": "9b4dcc9b60e35d23f3cb83b653bb9d7cad5adc76ac4cf0aee00b9a400d6c9454",
-    "Winter-Hub-x86_64.apk": "f5c84df09f5e0642433892c920651d580a86f74242250b1aae883ac4aa6f1086",
-    "Winter-Hub.apk": "a4fa01f25d25e79ebe725144c10a7ff9e5a69394422f66e6bbb286c56fe55cb5"
+    "Winter-Hub-Setup.exe": "281cfc22ed0eef9b1d0f38f6ea3aead2f5134015dd1e19ee304429ba661622ed",
+    "Winter-Hub-Windows.zip": "c8fe1bbf96de90a0634f3c0e065fb58d312a2574734a35f09801faab386b21f8",
+    "Winter-Hub-arm64-v8a.apk": "ab0edc51fef1332601fbdc7b7e9a5aee61b3af83a3d1bba797d469e5d627edfb",
+    "Winter-Hub-armeabi-v7a.apk": "8ac6376bd8b9ec28eb799ac009d7dfb860eb6ca15ce57597394bd2b5280309fc",
+    "Winter-Hub-x86_64.apk": "7f0821f1b5a300500b7db4f41d16422aa194b76375fa6b6d462f25ef53dd4a9f",
+    "Winter-Hub.apk": "ab0edc51fef1332601fbdc7b7e9a5aee61b3af83a3d1bba797d469e5d627edfb"
    },
    "s": {
-    "Winter-Hub-Setup.exe": 10328777,
-    "Winter-Hub-Windows.zip": 11800843,
-    "Winter-Hub-arm64-v8a.apk": 17329373,
-    "Winter-Hub-armeabi-v7a.apk": 14634211,
-    "Winter-Hub-x86_64.apk": 18820308,
-    "Winter-Hub.apk": 17329373
+    "Winter-Hub-Setup.exe": 10331485,
+    "Winter-Hub-Windows.zip": 11803207,
+    "Winter-Hub-arm64-v8a.apk": 17333469,
+    "Winter-Hub-armeabi-v7a.apk": 14638307,
+    "Winter-Hub-x86_64.apk": 18824404,
+    "Winter-Hub.apk": 17333469
    }
   },
   "Wateroflord/winter-jarvis|Jarvis-Setup.exe": {
    "a": {
-    "Jarvis-Setup.exe": "https://github.com/Wateroflord/winter-jarvis/releases/download/build-32/Jarvis-Setup.exe"
+    "Jarvis-Setup.exe": "https://github.com/Wateroflord/winter-jarvis/releases/download/build-33/Jarvis-Setup.exe"
    },
-   "b": 32,
-   "d": "2026-11-28",
+   "b": 33,
+   "d": "2026-11-29",
    "h": {
-    "Jarvis-Setup.exe": "322de3825f5674b238ad55cd485aa79425314a043fe274121c6804e65863e02b"
+    "Jarvis-Setup.exe": "7561d1b3b1e602d80b408666fe20459e1dedbc8ae0b5d68e64db4fe9132d54d7"
    },
    "s": {
-    "Jarvis-Setup.exe": 126620354
+    "Jarvis-Setup.exe": 126634752
    }
   },
   "Wateroflord/winter-language|Winter-Language-Setup.exe": {
@@ -687,5 +687,5 @@
    }
   }
  },
- "updated": "2026-11-29T16:57:12Z"
+ "updated": "2026-11-29T21:31:38Z"
 }
