@@ -1,6 +1,6 @@
 # Winter Hub
 
-Один лаунчер для приложений Winter: **КБЖУ Трекер** (с плагинами), **Dota Draft** и **Winter Chat**. Телефон (Android) и ПК (Windows).
+Один лаунчер для приложений Winter: **КБЖУ Трекер** (с плагинами), **Dota Draft**, **Winter Chat**, **Winter VPN**, **Джарвис**, **Winter Sprites** и игра **Зимний раннер**. Телефон (Android) и ПК (Windows).
 
 - Скачай хаб: раздел Releases → `Winter-Hub-arm64-v8a.apk` (почти все телефоны) или `Winter-Hub-Setup.exe` (ПК).
   Очень старый телефон — `Winter-Hub-armeabi-v7a.apk`.
@@ -10,3 +10,4 @@
   Просрочка и Mog Battle — теперь плагины внутри КБЖУ Трекера (шторка сверху).
 - Список приложений и новости — в `catalog.json` (хаб читает его из этого репозитория).
 - Общая сборка всех приложений и общий код (`packages/winter_core`) — тоже здесь, см. `ci/README.md`.
+- Сайт-портфолио — `docs/index.html` (GitHub Pages: Settings → Pages → Branch `main`, папка `/docs`).
