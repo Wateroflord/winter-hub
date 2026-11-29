@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winter — приложения и игры</title>
+<meta name="description" content="Winter Hub: свои приложения и игры для телефона и ПК — КБЖУ Трекер, Winter Chat, Winter VPN, Джарвис, Dota Draft и Зимний раннер.">
+<link rel="icon" href="{{icon:hub}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Onest:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: тихая зимняя ночь, тёплое «сделал сам для своих», без пафоса.
+   IDEA: страница — как ночной лес из «Зимнего раннера»: приложения висят над ёлками, как фонари-льдинки.
+   PICTURE: пиксельный ночной пейзаж с северным сиянием, бегущий герой и иконки приложений над лесом.
+   COLOUR and TYPE: тёмно-синяя ночь Winter Hub, лёд #7FD8FF, акцент — фиолетовое сияние #B57BFF; Pixelify Sans + Onest.
+   LAYOUT: сцена во всю ширину, под ней полосы: приложения, плагины, игры, как сделано, скачать. */
+:root{color-scheme:dark;--bg:#0A1020;--bg2:#111A2E;--bg3:#17223A;--line:#24324F;--ink:#EAF2FF;--mute:#9AAACB;--ice:#7FD8FF;--aur:#B57BFF;--snow:#F4F8FF}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Onest,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ice)}
+h1,h2,h3{font-family:"Pixelify Sans",Onest,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,4.4vw,52px);font-weight:700}
+h2{font-size:clamp(28px,4vw,40px);font-weight:700;margin-bottom:10px}
+h3{font-size:20px;font-weight:700}
+.band{padding:clamp(34px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:66ch;margin:0 0 26px}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,16,32,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav .logo{display:flex;align-items:center;gap:10px;font:700 20px "Pixelify Sans",sans-serif;color:var(--ink);text-decoration:none;margin-right:auto}
+nav .logo img{width:32px;height:32px;border-radius:8px}
+nav a.l{color:var(--mute);text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
+.hero{position:relative;background:#070E22}
+.scene{display:block;width:100%;height:clamp(380px,58vw,620px)}
+.hero .text{position:absolute;inset:0 0 18% 0;padding:clamp(26px,5vw,70px) max(5vw,16px) 0;background:linear-gradient(90deg,rgba(7,14,34,.92) 0%,rgba(7,14,34,.7) 34%,rgba(7,14,34,0) 52%)}
+.hero .text .wrap>*{max-width:480px}
+.hero p{color:#C9D8F2;font-size:clamp(16px,1.6vw,19px);margin:16px 0 24px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;background:var(--ice);color:#0A1020;font-weight:800;text-decoration:none;border:0}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--aur);outline-offset:3px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,272px),1fr));gap:16px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card .top{display:flex;gap:14px;align-items:center}
+.card img{width:56px;height:56px;border-radius:14px;flex:none;image-rendering:auto}
+.card .tag{color:var(--mute);font-size:14px;margin-top:2px}
+.card p{margin:0;color:#C9D8F2;font-size:15.5px}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.badge{font-size:13px;padding:3px 10px;border-radius:99px;background:var(--bg3);color:var(--mute);white-space:nowrap}
+.badge.new{background:rgba(181,123,255,.18);color:#D8C2FF}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.chip b{display:block;font-size:15.5px}
+.chip span{color:var(--mute);font-size:13.5px}
+.plug{background:linear-gradient(180deg,#0D1630,#0A1020)}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
+.game{border-left:3px solid var(--ice);background:var(--bg2);border-radius:0 14px 14px 0;padding:16px 18px}
+.game .eng{color:var(--mute);font-size:13.5px;margin:4px 0 8px}
+.game p{margin:0;font-size:15.5px;color:#C9D8F2}
+.game.wip{border-left-color:var(--aur)}
+.made{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px}
+.made div h3{color:var(--ice);margin-bottom:6px}
+.made p{margin:0;color:#C9D8F2}
+.get{background:radial-gradient(120% 140% at 80% 0%,#1C2D57 0%,#0A1020 60%);text-align:left}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px;max-width:720px}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:baseline}
+.steps li::before{content:counter(s);font:700 20px "Pixelify Sans",sans-serif;color:var(--ice);width:1.4em;flex:none}
+.news{display:grid;gap:12px;max-width:860px;margin:0;padding:0;list-style:none}
+.news li{display:grid;grid-template-columns:44px 1fr;gap:14px;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.news img{width:44px;height:44px;border-radius:11px}
+.news .meta{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;font-size:13.5px;color:var(--mute)}
+.news .meta b{color:var(--ink);font-size:15px}
+.news p{margin:4px 0 0;color:#C9D8F2;font-size:15.5px}
+.news li.fresh{border-color:rgba(181,123,255,.55)}
+.newsbar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:16px;color:var(--mute);font-size:14px}
+.newsbar button{font:inherit;font-weight:700;color:var(--ink);background:var(--bg3);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 18px;cursor:pointer}
+.newsbar button:focus-visible{outline:3px solid var(--aur);outline-offset:3px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.aur{animation:sway 14s ease-in-out infinite alternate;transform-origin:50% 50%}
+.aur.b{animation-duration:19s}
+@keyframes sway{from{transform:translateX(-3%) skewX(-4deg)}to{transform:translateX(3%) skewX(4deg)}}
+@media(prefers-reduced-motion:reduce){.aur{animation:none}}
+@media(max-width:1000px){
+  .hero{display:flex;flex-direction:column-reverse}
+  .hero .text{position:static;padding-bottom:8px;background:#070E22}
+  .hero .text .wrap>*{max-width:640px}
+  .scene{height:clamp(300px,62vw,480px)}
+}
+@media(max-width:600px){nav a.l{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><img src="{{icon:hub}}" alt="">Winter</a>
+  <a class="l" href="#apps">Приложения</a>
+  <a class="l" href="#news">Новости</a>
+  <a class="l" href="#games">Игры</a>
+  <a class="l" href="#made">Как сделано</a>
+  <a class="btn" href="#get">Скачать</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <svg class="scene" id="scene" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ночной зимний лес с северным сиянием, бегущий человечек и иконки приложений над ёлками">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#050A1A"/><stop offset=".55" stop-color="#13234A"/><stop offset=".86" stop-color="#2A4677"/>
+      </linearGradient>
+      <linearGradient id="au1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5EE6A8" stop-opacity="0"/><stop offset=".5" stop-color="#7FD8FF" stop-opacity=".28"/><stop offset="1" stop-color="#7FD8FF" stop-opacity="0"/></linearGradient>
+      <linearGradient id="au2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B57BFF" stop-opacity="0"/><stop offset=".5" stop-color="#B57BFF" stop-opacity=".26"/><stop offset="1" stop-color="#B57BFF" stop-opacity="0"/></linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#7FD8FF" stop-opacity=".45"/><stop offset="1" stop-color="#7FD8FF" stop-opacity="0"/></radialGradient>
+      <symbol id="pine" viewBox="0 0 60 100" overflow="visible">
+        <rect x="27" y="86" width="6" height="14" fill="#2A1C16"/>
+        <path d="M30 0 42 22H36L50 44H40L58 70H44L60 88H0L16 70H2L20 44H10L24 22H18Z" fill="currentColor"/>
+        <path d="M30 0 36 11H24ZM20 44H28L24 49ZM40 44H32L36 49ZM16 70H26L20 75ZM44 70H34L40 75Z" fill="#C9DCF4" opacity=".75"/>
+      </symbol>
+    </defs>
+    <rect width="1200" height="620" fill="url(#sky)"/>
+    <g id="stars"></g>
+    <circle cx="1010" cy="96" r="58" fill="url(#glow)"/>
+    <circle cx="1010" cy="96" r="30" fill="#EAF2FF"/><circle cx="1020" cy="90" r="25" fill="#D3E4F8"/>
+    <path class="aur" d="M-60 150 C 180 70, 360 210, 600 120 S 1000 60, 1260 150 L 1260 250 C 1000 170, 800 260, 600 220 S 180 170, -60 250Z" fill="url(#au1)"/>
+    <path class="aur b" d="M-60 210 C 220 140, 420 270, 700 190 S 1060 150, 1260 220 L 1260 300 C 1040 240, 820 320, 640 280 S 200 250, -60 310Z" fill="url(#au2)"/>
+    <path d="M0 430 L90 360 160 400 260 300 360 380 450 330 560 400 650 320 760 390 860 310 980 385 1080 335 1200 390 V620 H0Z" fill="#24395F"/>
+    <path d="M260 300 285 322 270 320 260 330 250 318 236 322ZM650 320 672 338 660 337 650 346 640 336 628 339ZM860 310 884 330 870 328 860 338 850 327 836 331ZM450 330 466 344 456 343 450 349 444 342 434 345Z" fill="#8FA9CF"/>
+    <g id="far" color="#16284A"></g>
+    <g id="icons"></g>
+    <g id="near" color="#0F1E38"></g>
+    <rect y="540" width="1200" height="80" fill="#DDE9F8"/><rect y="540" width="1200" height="4" fill="#FFFFFF"/>
+    <g fill="#B8CDE8"><rect x="80" y="556" width="40" height="4"/><rect x="300" y="574" width="26" height="4"/><rect x="520" y="560" width="46" height="4"/><rect x="760" y="580" width="30" height="4"/><rect x="980" y="562" width="40" height="4"/></g>
+    <g id="runner"></g>
+    <g id="snow" fill="#FFFFFF"></g>
+  </svg>
+  <div class="text"><div class="wrap">
+    <h1>Свои приложения и игры — для себя и друзей</h1>
+    <p>Winter — это семья приложений для телефона и ПК: питание и спорт, свой мессенджер и VPN, голосовой помощник, помощник для Доты и игры. Всё бесплатно, без рекламы и ставится в один клик из Winter Hub.</p>
+    <div class="btns"><a class="btn" href="#get">Скачать Winter Hub</a><a class="btn ghost" href="#apps">Что внутри</a></div>
+  </div></div>
+</header>
+
+<section class="band" id="apps"><div class="wrap">
+  <h2>Приложения</h2>
+  <p class="lead">Ставятся и обновляются через Winter Hub — один лаунчер на Android и Windows. Хаб сам выбирает версию под процессор телефона и проверяет каждый файл.</p>
+  <div class="apps" id="appGrid"></div>
+</div></section>
+
+<section class="band" id="news" style="padding-top:0"><div class="wrap">
+  <h2>Что нового</h2>
+  <p class="lead">Берётся прямо из каталога Winter Hub — тот же список обновлений, что видно в самом хабе.</p>
+  <ol class="news" id="newsList"></ol>
+  <div class="newsbar"><button type="button" id="newsMore">Показать ещё</button><span id="newsSrc"></span></div>
+</div></section>
+
+<section class="band plug"><div class="wrap">
+  <h2>Внутри КБЖУ Трекера — 15 плагинов</h2>
+  <p class="lead">Супер-приложение: лишнее выключается, переключение — шторкой сверху. С друзьями — через свой сервер Winter Chat.</p>
+  <div class="chips" id="plugins"></div>
+</div></section>
+
+<section class="band" id="games"><div class="wrap">
+  <h2>Игры</h2>
+  <p class="lead">Пиксель-арт, анимации и интерфейсы рисую сам, код пишу вместе с ИИ.</p>
+  <div class="games" id="gameGrid"></div>
+</div></section>
+
+<section class="band plug" id="made"><div class="wrap">
+  <h2>Как это сделано</h2>
+  <p class="lead">Всё работает на своих компьютерах и бесплатных сервисах — без подписок.</p>
+  <div class="made">
+    <div><h3>Flutter</h3><p>Один код — приложения для Android и Windows. Отдельный APK под каждый процессор, подписанные обновления.</p></div>
+    <div><h3>Свой сервер</h3><p>Go и PocketBase: чаты, звонки (LiveKit), рекорды, общие доски задач и Winter Cloud. Ставится на ПК из хаба.</p></div>
+    <div><h3>Python</h3><p>Джарвис: распознавание речи, голос и «мозг» работают локально на видеокарте.</p></div>
+    <div><h3>Сборка и проверка</h3><p>GitHub Actions: тесты, проверка на эмуляторе Android и на Windows, релиз и новости в хабе.</p></div>
+  </div>
+</div></section>
+
+<section class="band get" id="get"><div class="wrap">
+  <h2>Скачать</h2>
+  <ol class="steps">
+    <li>Скачай Winter Hub: на телефон — <b>Winter-Hub-arm64-v8a.apk</b>, на ПК — <b>Winter-Hub-Setup.exe</b>.</li>
+    <li>Открой хаб и поставь, что нужно: КБЖУ Трекер, Winter Chat, Dota Draft, Джарвис…</li>
+    <li>Для чата с друзьями: один ставит Winter Chat Server и Winter VPN, остальные входят по приглашению.</li>
+  </ol>
+  <div class="btns">
+    <a class="btn" href="https://github.com/Wateroflord/winter-hub/releases/latest">Winter Hub на GitHub</a>
+    <a class="btn ghost" href="https://github.com/Wateroflord">Все проекты</a>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <span>Winter · 2026 · Wateroflord</span>
+  <span>Сделано с любовью к зиме, пиксель-арту и друзьям ❄</span>
+</div></footer>
+
+<script>
+{
+const ICON = {{icons_json}};
+const apps = [
+  {i:'kbju', n:'КБЖУ Трекер', t:'Питание, спорт и 15 плагинов', d:'Фото еды — и ИИ считает калории и БЖУ. Вода, сон, тренировки, план питания, фото прогресса и Winter Arc — 365 дней дисциплины с рейтингом друзей.', p:['Android','Windows'], r:'kbju-tracker'},
+  {i:'chat', n:'Winter Chat', t:'Мессенджер для своих', d:'Чаты и группы с каналами, фото, видео, голосовые, звонки с камерой и демонстрацией экрана. Игровые вечера, статистика Доты, «Шпион» и совместный просмотр видео.', p:['Android','Windows','Linux'], r:'winter-chat', nw:'Шпион и «Смотреть вместе»'},
+  {i:'vpn', n:'Winter VPN', t:'Своя сеть для друзей', d:'Как Radmin VPN: Winter Chat и игры по IP без «белого» IP и проброса портов. Друг входит по приглашению одним тапом.', p:['Android','Windows'], r:'winter-vpn'},
+  {i:'jarvis', n:'Джарвис', t:'Голосовой помощник с HUD', d:'«Джарвис, открой Steam». Программы, музыка, таймеры, перевод в реальном времени, управление ПК с телефона и клипы из игр по Ctrl+Alt+R. Всё локально.', p:['Windows'], r:'winter-jarvis', nw:'Клипы из игр'},
+  {i:'dota', n:'Dota Draft', t:'Пики, контрпики и шанс победы', d:'Кого пикать против врагов и с союзниками, шанс победы, оверлей поверх игры, маршрут фарма и разбор матча.', p:['Android','Windows'], r:'dota-draft'},
+  {i:'sprites', n:'Winter Sprites', t:'Помощник для пиксель-арта', d:'Нарезка спрайт-листов, предпросмотр анимации, замена цветов и экспорт палитры, кадры и листы для Unity и Roblox.', p:['Windows'], r:'winter-sprites'},
+  {i:'runner', n:'Зимний раннер', t:'Пиксельный раннер', d:'Ночной зимний лес, снеговики, вороны и северное сияние. Магазин героев и улучшений, рекорды друзей через Winter Chat.', p:['Android','Windows'], r:'winter-runner', nw:'Новая игра'},
+];
+const plugins = [
+  ['Просрочка','сроки годности на полках'],['Winter Language','английский, польский, немецкий'],['Шахматы','Stockfish, задачи, на четверых'],
+  ['Сапёр','и гонка с другом'],['Winter Music','музыка, альбомы, радио'],['Winter Paint','рисунок и пиксель-арт'],['Уроки рисования','курс с упражнениями'],
+  ['Winter Walks','прогулки и пробежки по GPS'],['Выживание в лесу','офлайн-гайд и SOS'],['Mog Battle','оценка стиля'],['Winter Guitar','тюнер, игра под гитару, практика'],
+  ['Смены и зарплата','«на руки» для umowa zlecenie'],['Бюджет','траты, лимиты, копилки'],['Фокус','помидоры и общие доски задач'],['Push-Up Arena','отжимания 1 на 1 с рейтингом'],
+];
+const games = [
+  ['Зимний раннер','Flutter · телефон и ПК','Пиксельный раннер с магазином и рекордами друзей.',false],
+  ['FalseMemory','Unity · вместе с другом','Совместный проект: простой и понятный код для двоих.',true],
+  ['Тёмное фэнтези RPG','Unity · 2D пиксель-арт','Вид сверху, мрачный мир, свои спрайты и анимации.',true],
+  ['Soulslike в Roblox','Roblox Studio','Боёвка и боссы в духе Elden Ring.',true],
+  ['Боёвка с разрушением','Roblox Studio','Своя система боя, разрушаемая карта, школы и деревья навыков, PvP.',true],
+  ['Daggerfall в Roblox','Roblox Studio','Порт классической RPG: сначала ядро игры, потом PvP.',true],
+  ['Мод для Garry’s Mod','Z-City','Способности в стиле супергероев.',true],
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('appGrid').innerHTML = apps.map(a => `
+  <article class="card">
+    <div class="top"><img src="${ICON[a.i]}" alt="" width="56" height="56"><div><h3>${esc(a.n)}</h3><div class="tag">${esc(a.t)}</div></div></div>
+    <p>${esc(a.d)}</p>
+    <div class="badges">${a.nw ? `<span class="badge new">${esc(a.nw)}</span>` : ''}${a.p.map(p => `<span class="badge">${p}</span>`).join('')}
+      <a class="badge" href="https://github.com/Wateroflord/${a.r}">GitHub</a></div>
+  </article>`).join('');
+document.getElementById('plugins').innerHTML = plugins.map(([n, d]) => `<div class="chip"><b>${esc(n)}</b><span>${esc(d)}</span></div>`).join('');
+document.getElementById('gameGrid').innerHTML = games.map(([n, e, d, wip]) => `
+  <article class="game${wip ? ' wip' : ''}"><h3>${esc(n)}</h3><div class="eng">${esc(e)}${wip ? ' · в разработке' : ''}</div><p>${esc(d)}</p></article>`).join('');
+
+// Новости: при сборке вшиты из catalog.json, при открытии подтягиваются свежие с GitHub.
+const STATIC_CATALOG = {{catalog_json}};
+const CATALOG_URL = 'https://raw.githubusercontent.com/Wateroflord/winter-hub/main/catalog.json';
+const MONTHS = ['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'];
+const fmtDate = d => { const [y, m, dd] = String(d).split('-').map(Number); return y && m && dd ? `${dd} ${MONTHS[m - 1]} ${y}` : esc(d); };
+const daysAgo = d => (Date.now() - new Date(d + 'T12:00:00').getTime()) / 864e5;
+const ICON_OF = {chatserver: 'chat'};
+let feed = [], shown = 8;
+function buildFeed(cat) {
+  const out = [];
+  for (const n of cat.hubNews || []) out.push({date: n.date, text: n.text, name: 'Winter Hub', icon: ICON.hub});
+  for (const a of cat.apps || []) for (const n of a.news || []) {
+    const k = ICON_OF[a.id] || a.id;
+    out.push({date: n.date, text: n.text, name: a.name, icon: ICON[k] || a.icon});
+  }
+  const seen = new Set();
+  return out.filter(n => n.date && n.text && !seen.has(n.name + n.text) && seen.add(n.name + n.text))
+            .sort((x, y) => (y.date > x.date) - (y.date < x.date));
+}
+function renderNews() {
+  document.getElementById('newsList').innerHTML = feed.slice(0, shown).map(n => `
+    <li class="${daysAgo(n.date) < 4 ? 'fresh' : ''}"><img src="${esc(n.icon || ICON.hub)}" alt="" width="44" height="44" loading="lazy">
+      <div><div class="meta"><b>${esc(n.name)}</b><time datetime="${esc(n.date)}">${fmtDate(n.date)}</time></div><p>${esc(n.text)}</p></div></li>`).join('');
+  document.getElementById('newsMore').hidden = shown >= feed.length;
+}
+function applyCatalog(cat, live) {
+  feed = buildFeed(cat);
+  renderNews();
+  document.getElementById('newsSrc').textContent = live ? 'Обновлено только что из каталога' : 'Последние известные новости';
+}
+document.getElementById('newsMore').onclick = () => { shown += 8; renderNews(); };
+applyCatalog(STATIC_CATALOG, false);
+(async () => {
+  try {
+    const ctl = new AbortController(); setTimeout(() => ctl.abort(), 6000);
+    const r = await fetch(CATALOG_URL + '?t=' + Math.floor(Date.now() / 3e5), {signal: ctl.signal, cache: 'no-store'});
+    if (!r.ok) return;
+    const cat = await r.json();
+    if (Array.isArray(cat.apps)) applyCatalog(cat, true);
+  } catch (e) { /* без сети — остаются вшитые новости */ }
+})();
+
+// Сцена: звёзды, ёлки, иконки над лесом, пиксельный герой, снег.
+const NS = 'http://www.w3.org/2000/svg';
+const el = (tag, at) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); return e; };
+const rnd = (i, m) => ((i * 9301 + 49297) % 233280) / 233280 * m;
+const stars = document.getElementById('stars');
+for (let i = 0; i < 90; i++) stars.appendChild(el('rect', {x: rnd(i * 7 + 1, 1200), y: rnd(i * 13 + 5, 330), width: i % 9 ? 2 : 3, height: i % 9 ? 2 : 3, fill: '#fff', opacity: .35 + rnd(i * 3, .6)}));
+const pines = (g, n, y, h, seed) => { for (let i = 0; i < n; i++) { const hh = h * (0.75 + rnd(i * 31 + seed, .5)); g.appendChild(el('use', {href: '#pine', x: i * 1200 / n + rnd(i + seed, 40) - 20, y: y - hh, width: hh * .6, height: hh})); } };
+pines(document.getElementById('far'), 26, 548, 120, 3);
+pines(document.getElementById('near'), 9, 560, 230, 11);
+const ic = document.getElementById('icons');
+['kbju','chat','vpn','jarvis','dota','sprites','runner'].forEach((k, i) => {
+  const x = 640 + i * 78, y = 250 + (i % 2) * 62 + Math.sin(i) * 14;
+  ic.appendChild(el('circle', {cx: x + 30, cy: y + 30, r: 52, fill: 'url(#glow)'}));
+  ic.appendChild(el('image', {href: ICON[k], x, y, width: 60, height: 60}));
+});
+const grid = ['.....hh......','....HHHH.....','...HHHHHH....','...hhhhhhh...','...SSSSSSS...','...SSSSSES...','...SSSSSSS...','..FFFFFFFFF..','FFF.CCCCCC...','.F..CCCCCCG..','...CCCCCCCG..','..GCCCCCCC...','..G.CCCCCC...','....CCCCCC...','....LLLLLL...','....LL..LL...','...LL....LL..','...LL....LL..','..LL......LL.','..BB......BB.','.BBB.....BBB.'];
+const col = {H:'#EAF2FF',h:'#7FD8FF',S:'#F2C9A0',E:'#14182E',F:'#7FD8FF',C:'#2B4C7E',G:'#7FD8FF',L:'#1C2440',B:'#3A2A22'};
+const run = document.getElementById('runner'), P = 6, ox = 470, oy = 540 - grid.length * P;
+grid.forEach((row, r) => [...row].forEach((ch, c) => { if (col[ch]) run.appendChild(el('rect', {x: ox + c * P, y: oy + r * P, width: P, height: P, fill: col[ch]})); }));
+const snow = document.getElementById('snow');
+for (let i = 0; i < 70; i++) snow.appendChild(el('rect', {x: rnd(i * 17 + 2, 1200), y: rnd(i * 23 + 9, 600), width: i % 4 ? 3 : 4, height: i % 4 ? 3 : 4, opacity: .5 + rnd(i, .5)}));
+}
+</script>
+</body>
+</html>
