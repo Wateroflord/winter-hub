@@ -304,6 +304,11 @@ jobs:
           path: .winter
           sparse-checkout: /ci/
           sparse-checkout-cone-mode: false
+      # На новых образах Windows в Git Bash нет unzip, а flutter-action распаковывает им Flutter.
+      - name: unzip для flutter-action
+        shell: pwsh
+        run: |
+          if (-not (Get-Command unzip -ErrorAction SilentlyContinue)) { choco install unzip --no-progress -y }
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
